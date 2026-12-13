@@ -1,6 +1,7 @@
 {
- "date": "25.11.2026",
+ "date": "12.12.2026",
  "stores": [
+  "Turi",
   "Baraka",
   "Havas",
   "Korzinka",
@@ -10,23 +11,10 @@
  ],
  "products": [
   {
-   "name": "Buğdoy uni (1-nav)",
-   "category": "Don mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Baraka": 10450,
-    "Havas": 10500,
-    "Korzinka": 7995,
-    "Magnit": 6490,
-    "Makro": 9872
-   }
-  },
-  {
    "name": "Buğdoy uni (oliy nav)",
    "category": "Don mahsulotlari",
    "unit": "1 kg",
    "prices": {
-    "Baraka": 13900,
     "Havas": 13250,
     "Korzinka": 13245,
     "Magnit": 12990,
@@ -35,50 +23,14 @@
    }
   },
   {
-   "name": "Guruç (alanga)",
-   "category": "Don mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Baraka": 18222,
-    "Havas": 17900,
-    "Korzinka": 17745,
-    "Magnit": 17490,
-    "Makro": 18877,
-    "Olma": 16995
-   }
-  },
-  {
-   "name": "Guruç (lazer)",
-   "category": "Don mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Baraka": 21555,
-    "Havas": 21500,
-    "Korzinka": 20995,
-    "Magnit": 19990,
-    "Makro": 21655,
-    "Olma": 20495
-   }
-  },
-  {
-   "name": "Lahm (mol göşti)",
+   "name": "Lahm",
    "category": "Göşt mahsulotlari",
    "unit": "1 kg",
    "prices": {
     "Baraka": 169900,
-    "Korzinka": 175990,
-    "Magnit": 179990,
+    "Korzinka": 182990,
+    "Magnit": 182990,
     "Makro": 163990
-   }
-  },
-  {
-   "name": "Muzlatilgan göşt (import)",
-   "category": "Göşt mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Baraka": 99900,
-    "Havas": 94950,
-    "Korzinka": 89990
    }
   },
   {
@@ -87,20 +39,9 @@
    "unit": "1 kg",
    "prices": {
     "Baraka": 124900,
-    "Havas": 84950,
     "Korzinka": 119990,
-    "Magnit": 139990,
+    "Magnit": 119990,
     "Makro": 92990
-   }
-  },
-  {
-   "name": "Sarpanja (mol göşti)",
-   "category": "Göşt mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Korzinka": 139990,
-    "Magnit": 149990,
-    "Makro": 129990
    }
   },
   {
@@ -109,33 +50,7 @@
    "unit": "1 kg",
    "prices": {
     "Korzinka": 174990,
-    "Magnit": 178990,
-    "Makro": 162990
-   }
-  },
-  {
-   "name": "Parranda göşti (boldiri)",
-   "category": "Göşt mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Baraka": 49900,
-    "Havas": 44900,
-    "Korzinka": 39990,
-    "Magnit": 46990,
-    "Makro": 37490,
-    "Olma": 44990
-   }
-  },
-  {
-   "name": "Parranda göşti (butun)",
-   "category": "Göşt mahsulotlari",
-   "unit": "1 kg",
-   "prices": {
-    "Baraka": 49900,
-    "Havas": 48900,
-    "Korzinka": 49990,
-    "Makro": 38990,
-    "Olma": 44990
+    "Magnit": 189990
    }
   },
   {
@@ -144,21 +59,8 @@
    "unit": "1 litr",
    "prices": {
     "Baraka": 28900,
-    "Havas": 29900,
     "Korzinka": 28390,
-    "Magnit": 27990,
-    "Makro": 27490,
     "Olma": 28990
-   }
-  },
-  {
-   "name": "Paxta yoği",
-   "category": "Yoğlar",
-   "unit": "1 litr",
-   "prices": {
-    "Havas": 23450,
-    "Korzinka": 25544,
-    "Makro": 25490
    }
   },
   {
@@ -166,12 +68,12 @@
    "category": "Sabzavot va mevalar",
    "unit": "1 kg",
    "prices": {
-    "Baraka": 19900,
+    "Baraka": 22900,
     "Havas": 22900,
-    "Korzinka": 19490,
+    "Korzinka": 19990,
     "Magnit": 22990,
-    "Makro": 19590,
-    "Olma": 20590
+    "Makro": 20990,
+    "Olma": 21990
    }
   },
   {
@@ -181,23 +83,22 @@
    "prices": {
     "Baraka": 6900,
     "Havas": 6850,
-    "Korzinka": 7990,
+    "Korzinka": 6330,
     "Magnit": 8490,
-    "Makro": 8190,
-    "Olma": 8990
+    "Makro": 8490,
+    "Olma": 7490
    }
   },
   {
-   "name": "Sabzi (sariq)",
+   "name": "Sabzi",
    "category": "Sabzavot va mevalar",
    "unit": "1 kg",
    "prices": {
     "Baraka": 5900,
-    "Havas": 5450,
+    "Havas": 4950,
     "Korzinka": 4490,
-    "Magnit": 6490,
-    "Makro": 5490,
-    "Olma": 5890
+    "Magnit": 7490,
+    "Makro": 5490
    }
   },
   {
@@ -209,34 +110,46 @@
     "Havas": 6450,
     "Korzinka": 6990,
     "Magnit": 8490,
-    "Makro": 7490,
-    "Olma": 7490
+    "Makro": 7990,
+    "Olma": 6990
    }
   },
   {
-   "name": "Pomidor (qizil)",
+   "name": "Pomidor",
    "category": "Sabzavot va mevalar",
    "unit": "1 kg",
    "prices": {
-    "Baraka": 21900,
-    "Havas": 23850,
+    "Baraka": 20900,
+    "Havas": 20850,
     "Korzinka": 24990,
-    "Magnit": 23490,
-    "Makro": 26990,
-    "Olma": 23990
+    "Magnit": 20990,
+    "Makro": 24990,
+    "Olma": 19990
    }
   },
   {
-   "name": "Bodring (orzu)",
+   "name": "Bodring",
    "category": "Sabzavot va mevalar",
    "unit": "1 kg",
    "prices": {
-    "Baraka": 18900,
-    "Havas": 25950,
-    "Korzinka": 17990,
-    "Magnit": 19490,
-    "Makro": 26990,
-    "Olma": 26990
+    "Baraka": 29900,
+    "Havas": 34850,
+    "Korzinka": 34990,
+    "Magnit": 39490,
+    "Makro": 38990
+   }
+  },
+  {
+   "name": "Mandarin",
+   "category": "Sabzavot va mevalar",
+   "unit": "1 kg",
+   "prices": {
+    "Baraka": 29900,
+    "Havas": 35950,
+    "Korzinka": 36990,
+    "Magnit": 37990,
+    "Makro": 39990,
+    "Olma": 32990
    }
   },
   {
@@ -247,9 +160,82 @@
     "Baraka": 12111,
     "Havas": 13475,
     "Korzinka": 11995,
-    "Magnit": 12990,
+    "Magnit": 9950,
     "Makro": 12155,
     "Olma": 11995
+   }
+  },
+  {
+   "name": "Greçka",
+   "category": "Don mahsulotlari",
+   "unit": "1 kg",
+   "prices": {
+    "Baraka": 12666,
+    "Havas": 11950,
+    "Korzinka": 12745,
+    "Magnit": 12990,
+    "Makro": 16655
+   }
+  },
+  {
+   "name": "Şampun",
+   "category": "Maişiy kimyo",
+   "unit": "1 dona",
+   "prices": {
+    "Turi": 380,
+    "Havas": 53950,
+    "Korzinka": 57990,
+    "Makro": 50990,
+    "Olma": 48990
+   }
+  },
+  {
+   "name": "Qahva",
+   "category": "Içimliklar",
+   "unit": "1 dona",
+   "prices": {
+    "Turi": 130,
+    "Baraka": 91900,
+    "Havas": 64950,
+    "Korzinka": 50990,
+    "Magnit": 76990,
+    "Makro": 95990,
+    "Olma": 74990
+   }
+  },
+  {
+   "name": "Suv",
+   "category": "Içimliklar",
+   "unit": "1 dona",
+   "prices": {
+    "Turi": 1,
+    "Baraka": 4900,
+    "Korzinka": 4790,
+    "Makro": 5490,
+    "Olma": 4800
+   }
+  },
+  {
+   "name": "Çoy",
+   "category": "Içimliklar",
+   "unit": "1 dona",
+   "prices": {
+    "Turi": 25,
+    "Baraka": 27900,
+    "Korzinka": 28990,
+    "Magnit": 27990,
+    "Olma": 26900
+   }
+  },
+  {
+   "name": "Kir yuviş kukuni",
+   "category": "Maişiy kimyo",
+   "unit": "1 dona",
+   "prices": {
+    "Havas": 53950,
+    "Korzinka": 53990,
+    "Makro": 57990,
+    "Olma": 53990
    }
   }
  ]
