@@ -184,7 +184,7 @@
    "prices": {
     "Turi": 380,
     "Havas": 53950,
-    "Korzinka": 57990,
+    "Korzinka": 38990,
     "Makro": 50990,
     "Olma": 48990
    }
@@ -196,8 +196,6 @@
    "prices": {
     "Turi": 130,
     "Baraka": 91900,
-    "Havas": 64950,
-    "Korzinka": 50990,
     "Magnit": 76990,
     "Makro": 95990,
     "Olma": 74990
@@ -233,9 +231,9 @@
    "unit": "1 dona",
    "prices": {
     "Havas": 53950,
-    "Korzinka": 53990,
+    "Korzinka": 39990,
     "Makro": 57990,
-    "Olma": 53990
+    "Olma": 42990
    }
   }
  ]
