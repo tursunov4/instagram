@@ -1,5 +1,5 @@
 {
- "date": "17.12.2026",
+ "date": "24.12.2026",
  "stores": [
   "Turi",
   "Baraka",
@@ -18,7 +18,7 @@
     "Baraka": 13900,
     "Havas": 13500,
     "Korzinka": 13245,
-    "Magnit": 12995,
+    "Magnit": 12990,
     "Makro": 13490,
     "Olma": 13990
    }
@@ -30,7 +30,6 @@
    "prices": {
     "Baraka": 179900,
     "Korzinka": 182990,
-    "Magnit": 182990,
     "Makro": 174990
    }
   },
@@ -60,9 +59,10 @@
    "category": "Yoğlar",
    "unit": "1 litr",
    "prices": {
-    "Baraka": 26900,
-    "Korzinka": 22490,
+    "Baraka": 28900,
+    "Korzinka": 28390,
     "Magnit": 35222,
+    "Makro": 30998,
     "Olma": 28990
    }
   },
@@ -72,8 +72,8 @@
    "unit": "1 kg",
    "prices": {
     "Baraka": 22900,
-    "Havas": 18500,
-    "Korzinka": 19990,
+    "Havas": 22900,
+    "Korzinka": 18990,
     "Magnit": 22990,
     "Makro": 19990,
     "Olma": 21990
@@ -86,7 +86,7 @@
    "prices": {
     "Baraka": 7400,
     "Havas": 7350,
-    "Korzinka": 5990,
+    "Korzinka": 7490,
     "Magnit": 8490,
     "Makro": 8490,
     "Olma": 7490
@@ -98,8 +98,8 @@
    "unit": "1 kg",
    "prices": {
     "Baraka": 5400,
-    "Havas": 4950,
-    "Korzinka": 4490,
+    "Havas": 5350,
+    "Korzinka": 5490,
     "Magnit": 7490,
     "Makro": 5490
    }
@@ -114,7 +114,7 @@
     "Korzinka": 6990,
     "Magnit": 3990,
     "Makro": 7990,
-    "Olma": 6990
+    "Olma": 6490
    }
   },
   {
@@ -123,11 +123,11 @@
    "unit": "1 kg",
    "prices": {
     "Baraka": 20900,
-    "Havas": 24850,
-    "Korzinka": 24990,
-    "Magnit": 23490,
+    "Havas": 22850,
+    "Korzinka": 19990,
+    "Magnit": 24490,
     "Makro": 24490,
-    "Olma": 22990
+    "Olma": 27990
    }
   },
   {
@@ -135,11 +135,11 @@
    "category": "Sabzavot va mevalar",
    "unit": "1 kg",
    "prices": {
-    "Baraka": 44900,
+    "Baraka": 49900,
     "Havas": 49850,
     "Korzinka": 49990,
-    "Magnit": 40990,
-    "Makro": 49990
+    "Magnit": 49490,
+    "Makro": 51990
    }
   },
   {
@@ -148,9 +148,9 @@
    "unit": "1 kg",
    "prices": {
     "Baraka": 29900,
-    "Havas": 35950,
-    "Korzinka": 34990,
-    "Magnit": 32990,
+    "Havas": 34850,
+    "Korzinka": 28990,
+    "Magnit": 41990,
     "Makro": 34990,
     "Olma": 32990
    }
@@ -174,7 +174,7 @@
    "unit": "1 kg",
    "prices": {
     "Baraka": 12666,
-    "Havas": 11950,
+    "Havas": 12950,
     "Korzinka": 12745,
     "Magnit": 15990,
     "Makro": 16655
@@ -199,7 +199,7 @@
    "unit": "1 dona",
    "prices": {
     "Turi": 130,
-    "Baraka": 73900,
+    "Baraka": 91900,
     "Havas": 75900,
     "Korzinka": 91990,
     "Magnit": 76990,
@@ -241,9 +241,8 @@
    "prices": {
     "Baraka": 95900,
     "Havas": 95950,
-    "Korzinka": 67990,
-    "Magnit": 79950,
-    "Makro": 115980,
+    "Korzinka": 95990,
+    "Makro": 95990,
     "Olma": 95990
    }
   }
